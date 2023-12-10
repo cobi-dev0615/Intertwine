@@ -108,7 +108,7 @@ const CreateServerModal = () => {
                       <FormMessage />
                     </FormItem>
                   )}
-                ></FormField>
+                />
               </div>
 
               <FormField
